@@ -31,7 +31,7 @@
     </style>
 </head>
 <body>
-    <h1>Menu Liga</h1>
+    <h1>Halaman Liga</h1>
     <nav>
         <a href="index.php" class="active">Menu Utama</a>
         <a href="skor.php">Skor Liga</a>
