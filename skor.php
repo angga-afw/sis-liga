@@ -11,6 +11,23 @@
             h1 {
                 color: #333;
             }
+            nav {
+                display: flex;
+                gap: 10px;
+                margin-bottom: 20px;
+            }
+            nav a {
+                display: inline-block;
+                text-decoration: none;
+                color: #fff;
+                background-color: #007BFF;
+                padding: 10px 16px;
+                border-radius: 4px;
+            }
+            nav a:hover,
+            nav a.active {
+                background-color: #0056b3;
+            }
             label {
                 display: block;
                 margin-top: 10px;
@@ -27,6 +44,11 @@
         </style>      
     </head>
     <body>
+        <nav>
+            <a href="index.php">Menu Utama</a>
+            <a href="skor.php" class="active">Skor Liga</a>
+            <a href="liga.php">Liga</a>
+        </nav>
         <h1>Skor Liga</h1>
         <p>Welcome to the Skor Liga page!</p>
         <label>Skor Negara:</label>
